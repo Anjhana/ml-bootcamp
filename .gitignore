@@ -1,0 +1,12 @@
+# Python caches
+__pycache__/
+*.pyc
+
+# Data files
+*.csv
+*.xlsx
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.env
