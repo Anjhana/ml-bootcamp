@@ -12,6 +12,8 @@ def load_and_prepare_data():
     print("--> Loading California Housing dataset...")
     housing = fetch_california_housing(as_frame=True)
     df = housing.frame
+
+    df['MedHouseValue'] = housing.target
     
     # Using a subset of highly correlated features for clear learning:
     # MedInc (Median Income), HouseAge, AveRooms
